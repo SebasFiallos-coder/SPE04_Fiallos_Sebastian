@@ -15,8 +15,8 @@ Práctica desarrollada en lenguaje C que implementa la comunicación entre dos p
 ## Modificación realizada
 En el bloque de procesamiento de `receptor.c` se sustituyó la conversión a mayúsculas por una rutina que invierte el texto recibido (de atrás hacia adelante) directamente sobre la memoria compartida:
 
-* **Entrada:** `"hola linux"`
-* **Salida:** `"xunil aloh"`
+* **Entrada:** `"hola sistemas operativos"`
+* **Salida:** `"sovitarepo sametsis aloh"`
 
 ## Compilación
 Ejecuta los siguientes comandos en la terminal para compilar ambos programas enlazando la biblioteca de tiempo real (`-lrt`):
